@@ -62,5 +62,3 @@ npm run lint
 npm test
 npm run build
 ```
-
-[GitHub listing copy and media guide](docs/github-listing.md)
